@@ -1,0 +1,88 @@
+/* AI SystemOps Copilot - Dark Navy Enterprise Theme */
+
+.stApp {
+    background-color: #09111f;
+    color: #e2e8f0;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #0d172a;
+    border-right: 1px solid #1e293b;
+}
+
+h1, h2, h3 {
+    color: #f8fafc;
+    letter-spacing: -0.01em;
+}
+
+.ops-card {
+    background: linear-gradient(145deg, #0f1b30 0%, #0c1628 100%);
+    border: 1px solid #1e3a5f;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+.ops-metric-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #94a3b8;
+    margin-bottom: 0.25rem;
+}
+
+.ops-metric-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #38bdf8;
+    line-height: 1.2;
+}
+
+.ops-metric-sub {
+    font-size: 0.8rem;
+    color: #10b981;
+    margin-top: 0.25rem;
+}
+
+.ops-badge {
+    display: inline-block;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.badge-healthy {
+    background-color: rgba(16, 185, 129, 0.16);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.4);
+}
+
+.badge-warning {
+    background-color: rgba(245, 158, 11, 0.16);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.badge-critical {
+    background-color: rgba(239, 68, 68, 0.18);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.45);
+}
+
+.badge-info {
+    background-color: rgba(6, 182, 212, 0.16);
+    color: #22d3ee;
+    border: 1px solid rgba(6, 182, 212, 0.4);
+}
+
+.sim-banner {
+    background-color: rgba(59, 130, 246, 0.12);
+    border-left: 4px solid #06b6d4;
+    padding: 0.65rem 1rem;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    color: #bae6fd;
+    margin-bottom: 1rem;
+}

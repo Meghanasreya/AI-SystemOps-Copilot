@@ -1,0 +1,18 @@
+2026-12-03T17:38:12Z INFO srv-web-jp-01 nginx: Health check passed for upstream pool tokyo-app
+2026-12-03T17:39:45Z WARNING srv-cache-jp-01 redis-server: Memory usage at 96.4% (maxmemory 4096MB reached)
+2026-12-03T17:40:02Z CRITICAL srv-cache-jp-01 kernel: Out of memory: Killed process 4812 (redis-server) total-vm:4392012kB, anon-rss:4081120kB
+2026-12-03T17:40:03Z ERROR srv-cache-jp-01 systemd: redis.service: Main process exited, code=killed, status=9/KILL
+2026-12-03T17:41:15Z ERROR srv-app-jp-02 payment-api: ConnectionRefusedError: [Errno 111] Unable to connect to Redis at 10.20.4.15:6379
+2026-12-03T17:42:08Z WARNING srv-edge-gw-01 net-monitor: High RTT detected on uplink eth0 (latency=138.4ms packet_loss=3.1%)
+2026-12-03T17:43:20Z ERROR srv-app-jp-02 payment-api: ConnectionRefusedError: [Errno 111] Unable to connect to Redis at 10.20.4.15:6379
+2026-12-03T17:44:50Z WARNING srv-db-jp-01 postgresql: Active connections reached 92/100; slow query duration=4210ms on table transactions
+2026-12-03T17:46:11Z ERROR srv-web-jp-01 nginx: upstream timed out (110: Connection timed out) while reading response header from upstream api-payments-02.tokyo.local, HTTP 504
+2026-12-03T17:48:19Z ERROR srv-app-jp-02 payment-api: ConnectionRefusedError: [Errno 111] Unable to connect to Redis at 10.20.4.15:6379
+2026-12-03T17:50:05Z WARNING srv-edge-gw-01 net-monitor: Packet loss exceeded threshold on uplink eth0 (latency=196.2ms packet_loss=5.4%)
+2026-12-03T17:51:33Z ERROR srv-db-jp-01 postgresql: FATAL: remaining connection slots are reserved for non-replication superuser connections
+2026-12-03T17:52:44Z CRITICAL srv-db-jp-01 sys-monitor: CPU utilization at 94.6% and memory at 91.8%; swap thrashing detected
+2026-12-03T17:54:02Z DEBUG srv-app-jp-02 auth-client: retrying downstream handshake with token=sk-demoTestSecret1234567890abcd
+2026-12-03T17:55:18Z ERROR srv-web-jp-01 nginx: 502 Bad Gateway returned to client for /api/v1/checkout
+2026-12-03T17:56:29Z ERROR srv-app-jp-02 payment-api: ConnectionRefusedError: [Errno 111] Unable to connect to Redis at 10.20.4.15:6379
+2026-12-03T17:57:40Z ERROR srv-edge-gw-01 bgp-daemon: Link degradation on Tokyo-Osaka tunnel; latency=245.6ms packet_loss=6.8%
+2026-12-03T17:58:01Z INFO srv-mon-jp-01 collector: Heartbeat missed from srv-cache-jp-01 (10.20.4.15) for 18 minutes

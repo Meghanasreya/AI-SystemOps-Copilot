@@ -1,0 +1,23 @@
+timestamp,source_ip,target_server,username,event_type,status,auth_method,geo_location,details
+2026-12-03T17:45:10Z,10.10.0.5,srv-web-jp-01,deploy,ssh_login,success,publickey,Tokyo-Internal,Authorized deployment session
+2026-12-03T17:46:02Z,203.0.113.45,srv-auth-jp-01,root,ssh_login,failed,password,External-Unverified,Invalid password for root
+2026-12-03T17:46:18Z,203.0.113.45,srv-auth-jp-01,root,ssh_login,failed,password,External-Unverified,Invalid password for root
+2026-12-03T17:46:35Z,203.0.113.45,srv-auth-jp-01,admin,ssh_login,failed,password,External-Unverified,Invalid password for admin
+2026-12-03T17:46:50Z,203.0.113.45,srv-auth-jp-01,admin,ssh_login,failed,password,External-Unverified,Invalid password for admin
+2026-12-03T17:47:05Z,203.0.113.45,srv-auth-jp-01,ubuntu,ssh_login,failed,password,External-Unverified,Invalid password for ubuntu
+2026-12-03T17:47:22Z,203.0.113.45,srv-auth-jp-01,deploy,ssh_login,failed,password,External-Unverified,Invalid password for deploy
+2026-12-03T17:47:41Z,203.0.113.45,srv-auth-jp-01,postgres,ssh_login,failed,password,External-Unverified,Invalid password for postgres
+2026-12-03T17:48:00Z,203.0.113.45,srv-auth-jp-01,root,ssh_login,failed,password,External-Unverified,Invalid password for root
+2026-12-03T17:48:15Z,203.0.113.45,srv-auth-jp-01,sysadmin,ssh_login,failed,password,External-Unverified,Invalid user sysadmin
+2026-12-03T17:48:33Z,203.0.113.45,srv-auth-jp-01,test,ssh_login,failed,password,External-Unverified,Invalid user test
+2026-12-03T17:48:50Z,203.0.113.45,srv-auth-jp-01,operator,ssh_login,failed,password,External-Unverified,Invalid user operator
+2026-12-03T17:49:10Z,203.0.113.45,srv-auth-jp-01,root,ssh_login,failed,password,External-Unverified,Invalid password for root
+2026-12-03T03:14:22Z,198.51.100.77,srv-db-jp-01,svc-backup,ssh_login,success,password,Unknown-OffHours,Unusual off-hours password login from external IP
+2026-12-03T17:51:04Z,192.0.2.88,srv-app-jp-02,api_admin,api_auth,failed,token,External-Unverified,Expired or invalid API bearer token
+2026-12-03T17:51:20Z,192.0.2.88,srv-app-jp-02,api_admin,api_auth,failed,token,External-Unverified,Repeated invalid API token attempt
+2026-12-03T17:51:45Z,192.0.2.88,srv-app-jp-02,api_admin,api_auth,failed,token,External-Unverified,Repeated invalid API token attempt
+2026-12-03T17:52:12Z,192.0.2.88,srv-app-jp-02,api_admin,api_auth,failed,token,External-Unverified,Repeated invalid API token attempt
+2026-12-03T17:52:40Z,192.0.2.88,srv-app-jp-02,api_admin,api_auth,failed,token,External-Unverified,Repeated invalid API token attempt
+2026-12-03T17:53:05Z,192.0.2.88,srv-app-jp-02,api_admin,api_auth,failed,token,External-Unverified,Repeated invalid API token attempt
+2026-12-03T17:54:12Z,10.10.0.14,srv-mon-jp-01,sre-oncall,web_sso,success,mfa,Tokyo-Internal,Normal operator login
+2026-12-03T17:55:30Z,10.10.2.12,srv-auth-jp-01,svc-payments,sudo_escalation,failed,pam,Tokyo-Internal,Unexpected sudo attempt by service account
